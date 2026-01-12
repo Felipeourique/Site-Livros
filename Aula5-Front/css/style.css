@@ -1,0 +1,146 @@
+body{margin: 10px;}
+
+#total{
+    width: 100%;
+    max-width: 980px;
+    height: auto;
+    margin: auto;
+}
+
+header#topo{
+    width: 100%;
+    height: auto;
+    background-color: #c7444c;
+    /*http://colormind.io/image/
+    */
+
+    float: left;
+}
+
+figure#logotipo{
+    width: 204px;
+    height: 84px;
+    /*topo direita inferior esquerdo*/
+    margin: 20px auto;
+}
+
+nav#menu{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+    float: left;
+    text-align: center;
+    border-radius: 10px;
+    line-height: 40px;
+}
+
+nav#menu a{
+    text-decoration: none;
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    margin: 0px 15px;
+    font-weight: bold;
+}
+
+nav#menu a:hover{
+    color: white;
+    transition: 0,5s;
+    text-decoration: underline;
+}
+
+figure#banner{
+    width: 980px;
+    height: auto;
+    margin: auto;
+    float: left;
+    margin-left: 0px;
+}
+
+figure#banner img{
+    width: 100%;
+    height: 100%;
+}
+
+article#conteudo{
+    width: 60%;
+    height: auto;
+    float: left;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #f8f5f5;
+}
+
+aside#coluna{
+    width: 35%;
+    height: auto;
+    float: right;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #f8f5f5;
+    padding: 10px;
+}
+
+footer#rodape{
+    width: 100%;
+    height: 50px;
+    background-color: #080808;
+    color: grey;
+    text-align: center;/*centralizando o texto*/
+    line-height: 10px; /*centralizando verticalmente*/
+    float: left;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+div#anunciotablet{
+    width: 980px;
+    height: auto;
+    background-color: #000303;
+    color: grey;
+    text-align: center;
+    float: left;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    display: none;
+}
+
+/*MEDIA QUERY*/
+
+@media screen and (min-width: 600px) and (max-width: 800px){
+    div#anunciotablet{
+        display: block;
+    }
+}
+
+@media screen and (max-width: 599px){
+    #total{
+        width: 100%;
+    }
+    
+    article#conteudo,aside#coluna{
+        width: 100%;
+        float: none;
+    }
+    
+    figure#banner img{
+       display: none;  
+    }  
+
+}
+
+@media screen and (max-width:390px) {
+   nav#menu{
+		height:auto;	
+	}
+	
+	nav#menu a{
+		display:block;
+		border-bottom:1px solid #CCC;	
+	}
+	
+}
+/*FIM MEDIA QUERY*/
